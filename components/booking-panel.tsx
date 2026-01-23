@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { ArrowRight, Crown, MapPin, Route, CalendarClock, Sparkles, Clock, Plus, Minus } from "lucide-react";
+import { ArrowRight, Crown, MapPin, Route, Sparkles, Clock, Plus, Minus } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader } from "@/components/ui/card";
 import { Input } from "@/components/ui/input";
@@ -10,7 +10,7 @@ import { Separator } from "@/components/ui/separator";
 import { LocationInput } from "@/components/location-input";
 import { RideSelector } from "@/components/ride-selector";
 import type { Vehicle } from "@/lib/ride-data";
-import { calculateFare, calculateLuxuryFare, formatFare, formatHourlyRate } from "@/lib/ride-data";
+import { calculateFare, calculateLuxuryFare, formatFare } from "@/lib/ride-data";
 
 export function BookingPanel() {
   const [pickup, setPickup] = useState("");
